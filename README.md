@@ -30,10 +30,10 @@ The editable source diagrams are in [`01_slides/img/`](01_slides/img/).
 
 ### Handouts
 
-Two one-page handouts, ready to print (A4):
+Two handouts for the exercise, in **English and German**, as Markdown and printable PDF (A4):
 
-- **[Vetting checklist ("Prüfraster")](02_handouts/pruefraster.md)** — the five questions to decide whether an MCP server is safe to connect, with a traffic-light verdict.
-- **[Planning worksheet](02_handouts/worksheet.md)** — design one agentic workflow and assess it.
+- **Vetting checklist ("Prüfraster")** — the five questions to decide whether an MCP server is safe to connect, with a traffic-light verdict. [English](02_handouts/pruefraster_english.md) · [German](02_handouts/pruefraster_german.md)
+- **Planning worksheet** — design one agentic workflow and assess it. [English](02_handouts/worksheet_english.md) · [German](02_handouts/worksheet_german.md)
 
 ## Author
 - [David Goll](https://github.com/golldavid)
